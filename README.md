@@ -107,8 +107,8 @@ unitransit/
 ├── driver/                     dashboard, my-route, active-trip
 ├── admin/                      dashboard, students, drivers, buses, routes, stops,
 │                               schedules, monitoring, announcements, issues
-├── assets/css/                 style, auth, student, driver, admin, responsive
-├── assets/js/
+├── css/                 style, auth, student, driver, admin, responsive
+├── js/
 │   ├── storage.js              Local Storage data access layer
 │   ├── data.js                 demo dataset and initialisation
 │   ├── auth.js                 login, session and role guards
@@ -119,7 +119,7 @@ unitransit/
 │   ├── ui.js                   shell, icons, tables, modals, toasts
 │   ├── student.js, driver.js, admin.js   page controllers
 │   └── app.js                  bootstrap and routing
-└── assets/images/favicon.svg
+└── images/favicon.svg
 ```
 
 All styles live in external CSS files and every event handler is attached from
